@@ -1,0 +1,321 @@
+Программа осталась у часов. Выйти совсем: правой кнопкой по значку.⇒Programma saatlarda kaldı. Çıkmak için simgeye sağ tıklayın.
+Открыть⇒Aç
+Выход⇒Çıkış
+Изменения не сохранены. Закрыть без них?⇒Değişiklikler kaydedilmedi. Onları kaybetmeden kapat?
+Подсветка⇒Işıklandırma
+Выбери эффект, раскрась клавиши сам или поставь флаг.⇒Bir efekt seçin, tuşları kendiniz boyayın veya bir bayrak koyun.
+Клавиши⇒Tuşlar
+Щёлкни по клавише и выбери, что она будет делать. Действует, пока программа запущена.⇒Bir tuşa tıklayın ve ne yapacağını seçin. Uygulama çalışırken etkin olur.
+Макросы⇒Makrolar
+Щёлкни по клавише, на которую повесить макрос, и запиши нажатия. Действует, пока программа запущена.⇒Makro eklemek istediğiniz tuşa tıklayın ve basmaları kaydedin. Uygulama çalışırken etkin olur.
+Профили⇒Profiller
+Подсветка, клавиши и макросы вместе, под своим названием.⇒Işıklandırma, tuşlar ve makrolar tek bir ad altında birleşir.
+Проверка клавиш⇒Tuş testi
+Нажимай все клавиши подряд: рабочие закрасятся.⇒Tüm tuşları sırasıyla basın: çalışanlar renklenecek.
+Настройки⇒Ayarlar
+Игровой режим, сброс и полезные сочетания.⇒Oyun modu, sıfırlama ve faydalı kısayollar.
+K2 подключена по кабелю⇒K2 kablolu bağlı
+K2 не видна. Подключи кабель, переключатель сбоку на Cable⇒K2 görünmüyor. Kabloyu bağlayın, yan anahtarı Cable konumuna getirin.
+Читаю подсветку клавиатуры…⇒Klavyenin ışıklandırması okunuyor…
+Подключи клавиатуру кабелем.⇒Klavyeyi kabloyla bağlayın.
+Подсветка вернулась как в программе.⇒Işıklandırma uygulamadaki gibi geri geldi.
+ Подсветка запишется, когда подключишь кабель.⇒ Işıklandırma kabloyu bağladığınızda kaydedilecek.
+Подсветка запишется, когда подключишь кабель.⇒Aydınlatma kabloyu bağladığınızda kaydedilecektir.
+Записываю в клавиатуру…⇒Klavyeye yazıyorum…
+● Записать нажатия⇒● Basmaları kaydet
+Ничего не записано.⇒Hiçbir şey kaydedilmedi.
+Запись готова.⇒Kayıt hazır.
+Обмен отменён.⇒Değişim iptal edildi.
+С клавишей ⇒Tuşla
+ поменять нельзя: ею управляет сама клавиатура.⇒ değiştirilemez: klavye kendisi kontrol eder.
+Клавиши ⇒Tuşlar
+ и ⇒ ve
+ поменялись местами.⇒ yerleri değişti.
+Цвет #⇒Renk #
+Все⇒Hepsi
+Стрелки⇒Oklar
+Цифры⇒Rakamlara
+Буквы⇒Harfler
+Остальные⇒Diğerleri
+Радуга⇒Gökkuşağı
+Закат⇒Bataklık
+Океан⇒Okyanus
+Лес⇒Orman
+Неон⇒Neon
+Лава⇒Lava
+Лёд⇒Buz
+: флаг сейчас загорится на K2.⇒: bayrak şu anda K2'de yanacak.
+Флаг: ⇒Bayrak:
+Направление: ⇒Yön:
+Теперь щёлкни на картинке по второй клавише. Чтобы отменить, щёлкни снова по ⇒Şimdi resimdeki ikinci tuşa tıklayın. İptal etmek için tekrar tıklayın
+Del станет Insert, а Fn + Del будет удалять.⇒Del Insert olacak ve Fn + Del siler.
+Del и Insert снова на своих местах.⇒Del ve Insert yerlerine geri döndü.
+Выбери клавишу на картинке⇒Resimdeki bir tuş seçin
+Клавишу ⇒Tuş
+ менять нельзя: ею управляет сама клавиатура⇒ değiştirilemez: klavye kendisi kontrol eder
+как обычно⇒geleneksel gibi
+Сначала выбери шаг в списке.⇒İlk olarak listeden bir adım seçin.
+Макрос убран.⇒Makro kaldırıldı.
+Мышь⇒Fare
+Нужно число от ⇒Bir sayı gerekir
+ до ⇒ den
+Сначала выбери клавишу на картинке.⇒İlk önce resimdeki tuşu seçin.
+Выбери один шаг, который нужно передвинуть.⇒Taşınacak bir adım seçin.
+■ Остановить⇒■ Durdur
+Идёт запись. Нажимай клавиши, потом щёлкни мышью «Остановить».⇒Kayıt devam ediyor. Tuşlara basın, sonra fareyle “Durdur”a tıklayın.
+Макрос на клавише ⇒Makro tuşa
+На клавише ⇒Tuşta
+ макроса пока нет⇒ henüz makro yok
+Напиши название без знаков \ / : * ? " < > |⇒İsimde \ / : * ? " < > | karakterleri olmadan yazın
+Профиль «⇒Profil “
+» уже есть. Заменить его?⇒” zaten var. Değiştirelim mi?
+» сохранён.⇒” kaydedildi.
+Профиль K2|*.k2⇒K2 profili|*.k2
+Такой профиль уже есть. Заменить его?⇒Böyle bir profil zaten var. Değiştirelim mi?
+Профиль добавлен.⇒Profil eklendi.
+ мс⇒ ms
+ из ⇒ / 
+Готово.⇒Tamamlandı.
+Убрать все назначения клавиш и макросы?⇒Tüm tuş atamalarını ve makroları kaldırmak ister misiniz?
+Удалить все макросы?⇒Tüm makroları silmek ister misiniz?
+Вернуть подсветку, которая была до первого запуска, и убрать все назначения клавиш и макросы?⇒İlk çalıştırmadan önceki ışıklandırmayı geri getirin ve tüm tuş atamalarını ve makroları kaldırın?
+Файл backup\led.bin повреждён.⇒backup\led.bin dosyası bozuk.
+Всё вернулось как было.⇒Her şey olduğu gibi geri döndü.
+» не читается: файл повреждён.⇒” okunamıyor: dosya bozuk.
+Включить⇒Aç
+» включён.⇒” açık.
+Удалить⇒Sil
+Удалить профиль «⇒Profil “i sil
+»? Вернуть его будет нельзя.⇒”? Geri alınamaz.
+Последняя: ⇒Son:
+Все клавиши работают⇒Tüm tuşlar çalışıyor
+Проверено ⇒Kontrol edildi
+Можно зажать несколько сразу и посмотреть, сколько увидит компьютер.⇒Birden fazla tuşa aynı anda basabilir ve bilgisayarın ne gördüğünü görebilirsiniz.
+Больше всего одновременно: ⇒En çok aynı anda:
+Клавиатура не найдена. Подключи K2 кабелем и поставь боковой переключатель в положение Cable.⇒Klavye bulunamadı. K2'yi kabloyla bağlayın ve yan anahtarı Cable konumuna getirin.
+Клавиатура не приняла данные. Проверь кабель.⇒Klavye veriyi almadı. Kablosunu kontrol edin.
+Клавиатура не ответила. Проверь кабель.⇒Klavye cevap vermedi. Kablosunu kontrol edin.
+Клавиатура отклонила команду 0x⇒Klavye 0x komutunu reddetti
+. Попробуй ещё раз.⇒. Tekrar deneyin.
+Клавиатура сохранила не то, что было отправлено. Запиши ещё раз.⇒Klavye gönderilen şeyi kaydetmedi. Yeniden yazın.
+Ctrl справа⇒Sağ Ctrl
+Shift справа⇒Sağ Shift
+Alt справа⇒Sağ Alt
+Win справа⇒Sağ Win
+Пробел⇒Boşluk
+Меню⇒Menü
+код ⇒kod
+Нет на K2⇒K2'de yok
+Буквы и цифры⇒Harfler ve rakamlar
+Служебные⇒Servis tuşları
+Сочетания⇒Kısayollar
+Копировать⇒Kopyala
+Вставить⇒Yapıştır
+Вырезать⇒Kes
+Отменить⇒Geri al
+Повторить⇒Yinele
+Выделить всё⇒Tümünü seç
+Сохранить⇒Kaydet
+Найти⇒Bul
+Снимок области⇒Alan kesiti
+Буфер обмена⇒Panoya kopyala
+Эмодзи⇒Emoji
+Сменить язык⇒Dil değiştir
+Win + Пробел⇒Win + Boşluk
+Другое окно⇒Diğer pencere
+Закрыть окно⇒Pencereyi kapat
+Рабочий стол⇒Masaüstü
+Проводник⇒Gezgin
+Блокировка⇒Kilit
+Диспетчер задач⇒Görev yöneticisi
+Новая вкладка⇒Yeni sekme
+Закрыть вкладку⇒Sekmeyi kapat
+Вернуть вкладку⇒Sekmeyi yeniden aç
+Стол слева⇒Sol masaüstü
+Стол справа⇒Sağ masaüstü
+Мультимедиа⇒Multimedya
+Громче⇒Ses yükselt
+Тише⇒Ses kısalt
+Без звука⇒Sessiz
+Пауза⇒Duraklat
+Играть или пауза⇒Oynat veya duraklat
+След. трек⇒Sonraki parça
+Пред. трек⇒Önceki parça
+Стоп⇒Durdur
+Плеер⇒Çalıcı
+Калькулятор⇒Hesap makinesi
+Компьютер⇒Bilgisayar
+Почта⇒Posta
+Браузер⇒Tarayıcı
+Поиск⇒Ara
+Назад⇒Geri
+Вперёд⇒İleri
+Обновить⇒Yenile
+Избранное⇒Favoriler
+Левая⇒Sol
+Правая⇒Sağ
+Средняя⇒Orta
+Мышь назад⇒Fare geri
+Мышь вперёд⇒Fare ileri
+Колесо вверх⇒Tekerlek yukarı
+Колесо вниз⇒Tekerlek aşağı
+Система⇒Sistem
+Отключить⇒Devre Dışı Bırak
+Клавиша ничего не делает⇒Tuş hiçbir şey yapmaz
+Сон⇒Uyku
+Усыпить компьютер⇒Bilgisayarı uyut
+Макрос⇒Makro
+Другое⇒Diğer
+мышь⇒Fare
+Символ «⇒Karakter “
+» нельзя набрать в ⇒» yazılamaz
+русской⇒Rusça
+английской⇒İngilizce
+ раскладке.⇒ diziliş.
+ пустой. Запиши его или убери.⇒ is empty. Record it or remove it.
+Макрос слишком длинный. Сделай его короче.⇒Makro çok uzun. Kısalt.
+Это не профиль K2 или файл повреждён.⇒Bu bir K2 profili değil veya dosya bozuk.
+Свой рисунок⇒Özel çizim
+Выключить⇒Off
+Ровный свет⇒Sabit ışık
+Дыхание⇒Nefes alma
+Смена цветов⇒Renk döngüsü
+Волна⇒Dalga
+Перелив⇒Parıltı
+Круги⇒Dalgalar
+По краям⇒Kenarlarda
+Змейка⇒Kobay
+Бегущая линия⇒Koşan çizgi
+Косые линии⇒Eğik çizgiler
+Туда-сюда⇒Geri ve ileri
+Звёзды⇒Yıldızlar
+Дождь⇒Yağmur
+Конфетти⇒Konfeti
+Вспышка⇒Flaş
+Затухание⇒Solma
+Линии от нажатия⇒Basınca çizgiler
+Косые от нажатия⇒Basınca çaprazlar
+Круги от нажатия⇒Basınca yaylar
+Грузия⇒Gürcistan
+Беларусь⇒Belarus
+Украина⇒Ukrayna
+Казахстан⇒Kazakistan
+Армения⇒Ermenistan
+Азербайджан⇒Azerbaycan
+Узбекистан⇒Özbekistan
+Киргизия⇒Kırgızistan
+Молдова⇒Moldova
+Литва⇒Litvanya
+Латвия⇒Letonya
+Эстония⇒Estonya
+Германия⇒Almanya
+Франция⇒Fransa
+Италия⇒İtalya
+Испания⇒İspanya
+Португалия⇒Portekiz
+Великобритания⇒Birleşik Krallık
+Ирландия⇒İrlanda
+Нидерланды⇒Hollanda
+Бельгия⇒Belçika
+Швейцария⇒İsviçre
+Австрия⇒Avusturya
+Польша⇒Polonya
+Чехия⇒Çekya
+Россия⇒Rusya
+Венгрия⇒Macaristan
+Румыния⇒Romanya
+Болгария⇒Bulgaristan
+Сербия⇒Sırbistan
+Греция⇒Yunanistan
+Швеция⇒İsveç
+Норвегия⇒Norveç
+Финляндия⇒Finlandiya
+Дания⇒Danimarka
+США⇒USA
+Канада⇒Kanada
+Мексика⇒Meksika
+Бразилия⇒Brezilya
+Аргентина⇒Arjantin
+Турция⇒Türkiye
+Израиль⇒İsrail
+Индия⇒Hindistan
+Китай⇒Çin
+Япония⇒Japonya
+Корея⇒Kore
+Вьетнам⇒Vietnam
+Клавиатура⇒Klavyen
+Выбор цвета мышью. Рядом есть поле для кода цвета⇒Fare ile renk seçin. Yanında bir renk kodu alanı var.
+Windows не дала следить за клавишами.⇒Windows tuşları izlemeye izin vermedi.
+Ищу клавиатуру…⇒Klavye arıyorum…
+Эффекты⇒Efektler
+Рисование⇒Çizim
+Флаги стран⇒Ülke bayrakları
+Кисть⇒Fırça
+Ластик⇒Silgi
+Взять цвет с клавиши⇒Bir tuştan renk seç
+Покрасить группу выбранным цветом⇒Seçilen renkle grubu boyayın
+Готовые переливы⇒Hazır geçişler
+Цвет⇒Renk
+Код цвета⇒Renk kodu
+Код цвета, например #FF7A3D⇒Renk kodu, örneğin #FF7A3D
+Яркость⇒Parlaklık
+Вернуть яркость⇒Parlaklığı geri getir
+Скорость⇒Hız
+Направление⇒Yön
+Радужные цвета⇒Gökkuşağı renkleri
+Поменять Del и Insert⇒Del ve Insert'ı değiştir
+Del станет Insert, а Fn + Del будет удалять⇒Del Insert olacak, Fn + Del silme işlemi yapacak
+Поменять местами с…⇒... ile yer değiştir
+Нажми и щёлкни по второй клавише⇒İkinci tuşa basın ve tıklayın
+Как обычно⇒Gibi olduğu gibi
+Вместе с:⇒Birlikte:
+Мои макросы⇒Makro'larım
+Передвинуть шаг раньше⇒Adımı önceki konuma taşı
+Передвинуть шаг позже⇒Adımı sonraki konuma taşı
+Убрать шаг⇒Adımı kaldır
+Удалить макрос⇒Makroyu sil
+Шаги макроса⇒Makro adımları
+Как повторять⇒Nasıl tekrar edilir
+Один раз⇒Bir kez
+До нажатия⇒Basılana kadar
+Раз:⇒Zamanlar:
+Сколько раз⇒Kaç kez
+Добавить текст⇒Metin ekle
+Текст для макроса⇒Makro metni
+Сработает в той раскладке, на которой написан⇒Yazıldığı düzende çalışır
+Пауза, мс⇒Duraklatma, ms
+Пауза в миллисекундах⇒Milisaniye cinsinden duraklatma
+Добавить⇒Add
+Всем⇒All
+Поставить эту паузу во всех местах⇒Bu duraklamayı her yerde kullanın
+Добавить мышь⇒Fare ekle
+Начать заново⇒Yeniden başla
+Клавиши Fn и Light компьютер не видит, поэтому здесь они не отмечаются. Верхний ряд отмечается, когда он работает как F1–F12.⇒Fn ve Light tuşları bilgisayar tarafından görülmediği için burada işaretlenmezler. Üst sıra yalnızca F1–F12 olarak çalıştığında işaretlenir.
+Сохранить то, что сейчас на экране⇒Ekranda şu anki olanı kaydet
+Название⇒İsim
+Название профиля⇒Profil adı
+Сохранить профиль⇒Profili kaydet
+Добавить из файла⇒Dosyadan ekle
+Открыть папку⇒Klasörü aç
+Профилей пока нет. Настрой подсветку и клавиши, придумай название и сохрани: потом переключишь одной кнопкой.⇒Henüz profil yok. Aydınlatmayı ve tuşları ayarla, bir isim ver ve kaydet: sonra tek bir düğmeyle değiştir.
+Автозагрузка⇒Başlangıç
+Макросы, назначения клавиш и отключение Win выполняет сама программа, поэтому она должна быть запущена. Если закрыть окно, она останется у часов. Выйти совсем: правой кнопкой по значку у часов.⇒Makrolar, tuş atamaları ve Win kilidi uygulama tarafından yürütülür, bu yüzden çalışıyor olmalı. Pencereyi kapatırsanız saat simgesinde kalır. Tamamen çıkmak için saatteki simgeye sağ tıklayın.
+Запускать вместе с Windows⇒Windows ile başlat
+Игровой режим⇒Oyun modu
+Отключить клавишу Win, чтобы не вылетать из игры⇒Win tuşunu devre dışı bırak, böylece oyunlardan düşmezsiniz
+Повтор при удержании клавиши⇒Tuş tutulduğunda tekrar
+Это настройка Windows: действует сразу и на все клавиатуры.⇒Bu bir Windows ayarıdır: hemen ve tüm klavyelere uygulanır.
+Задержка перед повтором⇒Tekrar öncesi gecikme
+Скорость повтора⇒Tekrar hızı
+Поле для проверки⇒Test alanı
+Зажми здесь любую клавишу, чтобы проверить⇒Burada herhangi bir tuşa basılı tutarak test edin
+Сброс⇒Sıfırla
+Все клавиши как обычно⇒Tüm tuşlar normal şekilde
+Удалить все макросы⇒Tüm makroları sil
+Вернуть как было до программы⇒Uygulamadan önceki haline geri dön
+Все три кнопки срабатывают сразу.⇒Üç düğme de aynı anda çalışıyor.
+Сочетания на самой клавиатуре⇒Klavye üzerindeki kısayollar
+Из инструкции к K2 и с сайта Keychron. Работают и без программы.⇒K2 kullanım kılavuzundan ve Keychron sitesinden. Uygulama olmadan da çalışıyor.
+Fn + I + D, держать от 3 до 6 секунд    поменять Del и Insert местами. Если включишь и это, и такой же переключатель в «Клавишах», они отменят друг друга.⇒Fn + I + D, hold 3 to 6 seconds swap Del and Insert. If you turn on both this and the same switch in “Keys”, they cancel each other.
+Fn + X + L, держать 4 секунды    верхний ряд: F1–F12 или мультимедиа⇒Fn + X + L, hold 4 seconds top row: F1–F12 or media
+Fn + J + Z, держать 4 секунды    полный сброс клавиатуры до заводских настроек⇒Fn + J + Z, hold 4 seconds full factory reset of the keyboard

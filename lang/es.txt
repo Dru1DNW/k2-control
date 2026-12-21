@@ -1,0 +1,321 @@
+Программа осталась у часов. Выйти совсем: правой кнопкой по значку.⇒La aplicación permanece en la bandeja. Para salir, haga clic derecho en su icono.
+Открыть⇒Abrir
+Выход⇒Salir
+Изменения не сохранены. Закрыть без них?⇒Los cambios no se guardaron. ¿Cerrar sin ellos?
+Подсветка⇒Iluminación
+Выбери эффект, раскрась клавиши сам или поставь флаг.⇒Elige un efecto, pinta las teclas tú mismo o selecciona una bandera.
+Клавиши⇒Teclas
+Щёлкни по клавише и выбери, что она будет делать. Действует, пока программа запущена.⇒Haz clic en una tecla y elige su función. Funciona mientras la aplicación esté activa.
+Макросы⇒Macros
+Щёлкни по клавише, на которую повесить макрос, и запиши нажатия. Действует, пока программа запущена.⇒Haz clic en la tecla donde asignar el macro y registra las pulsaciones. Funciona mientras la aplicación esté activa.
+Профили⇒Perfiles
+Подсветка, клавиши и макросы вместе, под своим названием.⇒Iluminación, teclas y macros combinados bajo un mismo nombre.
+Проверка клавиш⇒Prueba de teclas
+Нажимай все клавиши подряд: рабочие закрасятся.⇒Presiona todas las teclas en sucesión: las que funcionen se colorearán.
+Настройки⇒Configuraciones
+Игровой режим, сброс и полезные сочетания.⇒Modo juego, restablecer y atajos útiles.
+K2 подключена по кабелю⇒K2 conectada por cable
+K2 не видна. Подключи кабель, переключатель сбоку на Cable⇒K2 no detectado. Conecta el cable, pon el interruptor lateral en Cable
+Читаю подсветку клавиатуры…⇒Leyendo la iluminación del teclado…
+Подключи клавиатуру кабелем.⇒Conecta el teclado por cable.
+Подсветка вернулась как в программе.⇒La iluminación volvió a lo que muestra la aplicación.
+ Подсветка запишется, когда подключишь кабель.⇒ La iluminación se guardará cuando conectes el cable.
+Подсветка запишется, когда подключишь кабель.⇒Iluminación se guardará al conectar el cable.
+Записываю в клавиатуру…⇒Escribiendo en el teclado…
+● Записать нажатия⇒● Registrar pulsaciones
+Ничего не записано.⇒Nada registrado.
+Запись готова.⇒Grabación lista.
+Обмен отменён.⇒Intercambio cancelado.
+С клавишей ⇒Con la tecla
+ поменять нельзя: ею управляет сама клавиатура.⇒ no se puede cambiar: el teclado lo controla solo.
+Клавиши ⇒Teclas
+ и ⇒ y
+ поменялись местами.⇒ se cambiaron de lugar.
+Цвет #⇒Color #
+Все⇒Todo
+Стрелки⇒Flechas
+Цифры⇒Dígitos
+Буквы⇒Letras
+Остальные⇒Otros
+Радуга⇒Arcoíris
+Закат⇒Atardecer
+Океан⇒Océano
+Лес⇒Bosque
+Неон⇒Neón
+Лава⇒Lava
+Лёд⇒Hielo
+: флаг сейчас загорится на K2.⇒: la bandera se encenderá en K2 ahora.
+Флаг: ⇒Bandera:
+Направление: ⇒Dirección:
+Теперь щёлкни на картинке по второй клавише. Чтобы отменить, щёлкни снова по ⇒Ahora haz clic en la segunda tecla de la imagen. Para cancelar, haz clic nuevamente en
+Del станет Insert, а Fn + Del будет удалять.⇒Del se convertirá en Insert, y Fn + Del borrará.
+Del и Insert снова на своих местах.⇒Del e Insert vuelven a su lugar.
+Выбери клавишу на картинке⇒Selecciona una tecla de la imagen
+Клавишу ⇒Tecla
+ менять нельзя: ею управляет сама клавиатура⇒ no se puede cambiar: el teclado lo controla solo
+как обычно⇒como siempre
+Сначала выбери шаг в списке.⇒Primero selecciona un paso en la lista.
+Макрос убран.⇒Macro eliminado.
+Мышь⇒Ratón
+Нужно число от ⇒Necesitas un número de
+ до ⇒ a
+Сначала выбери клавишу на картинке.⇒Primero elige una tecla de la imagen.
+Выбери один шаг, который нужно передвинуть.⇒Selecciona un paso que mover.
+■ Остановить⇒■ Detener
+Идёт запись. Нажимай клавиши, потом щёлкни мышью «Остановить».⇒Grabando. Pulsa teclas, luego haz clic en “Detener” con el ratón.
+Макрос на клавише ⇒Macro en tecla
+На клавише ⇒En la tecla
+ макроса пока нет⇒ no hay macro todavía
+Напиши название без знаков \ / : * ? " < > |⇒Escribe un nombre sin \ / : * ? " < > |
+Профиль «⇒Perfil “
+» уже есть. Заменить его?⇒” ya existe. ¿Reemplazarlo?
+» сохранён.⇒” guardado.
+Профиль K2|*.k2⇒Perfil K2|*.k2
+Такой профиль уже есть. Заменить его?⇒Este perfil ya existe. ¿Reemplazarlo?
+Профиль добавлен.⇒Perfil añadido.
+ мс⇒ ms
+ из ⇒ de
+Готово.⇒Listo.
+Убрать все назначения клавиш и макросы?⇒¿Eliminar todas las asignaciones de teclas y macros?
+Удалить все макросы?⇒¿Eliminar todos los macros?
+Вернуть подсветку, которая была до первого запуска, и убрать все назначения клавиш и макросы?⇒Restaurar la iluminación previa al primer inicio y eliminar todas las asignaciones de teclas y macros?
+Файл backup\led.bin повреждён.⇒El archivo backup\led.bin está dañado.
+Всё вернулось как было.⇒Todo volvió a lo original.
+» не читается: файл повреждён.⇒” no se puede leer: el archivo está dañado.
+Включить⇒Encender
+» включён.⇒” encendido.
+Удалить⇒Eliminar
+Удалить профиль «⇒Eliminar perfil “
+»? Вернуть его будет нельзя.⇒”? No se podrá recuperar.
+Последняя: ⇒Último:
+Все клавиши работают⇒Todas las teclas funcionan
+Проверено ⇒Verificado
+Можно зажать несколько сразу и посмотреть, сколько увидит компьютер.⇒Puedes mantener varias al mismo tiempo y ver cuántas ve la computadora.
+Больше всего одновременно: ⇒El máximo simultáneo:
+Клавиатура не найдена. Подключи K2 кабелем и поставь боковой переключатель в положение Cable.⇒Teclado no encontrado. Conecta K2 por cable y pon el interruptor lateral en Cable.
+Клавиатура не приняла данные. Проверь кабель.⇒El teclado no aceptó los datos. Revisa el cable.
+Клавиатура не ответила. Проверь кабель.⇒El teclado no respondió. Revisa el cable.
+Клавиатура отклонила команду 0x⇒El teclado rechazó el comando 0x
+. Попробуй ещё раз.⇒. Inténtalo de nuevo.
+Клавиатура сохранила не то, что было отправлено. Запиши ещё раз.⇒El teclado guardó algo distinto a lo enviado. Escribe otra vez.
+Ctrl справа⇒Control derecho
+Shift справа⇒Mayúsculas derecha
+Alt справа⇒Alt derecho
+Win справа⇒Win derecho
+Пробел⇒Espacio
+Меню⇒Menú
+код ⇒código
+Нет на K2⇒No en K2
+Буквы и цифры⇒Letras y dígitos
+Служебные⇒Teclas de servicio
+Сочетания⇒Atajos
+Копировать⇒Copiar
+Вставить⇒Pegar
+Вырезать⇒Cortar
+Отменить⇒Deshacer
+Повторить⇒Repetir
+Выделить всё⇒Seleccionar todo
+Сохранить⇒Guardar
+Найти⇒Buscar
+Снимок области⇒Recorte de pantalla
+Буфер обмена⇒Portapapeles
+Эмодзи⇒Emoji
+Сменить язык⇒Cambiar idioma
+Win + Пробел⇒Win + Espacio
+Другое окно⇒Ventana siguiente
+Закрыть окно⇒Cerrar ventana
+Рабочий стол⇒Escritorio
+Проводник⇒Explorador
+Блокировка⇒Bloqueo
+Диспетчер задач⇒Administrador de tareas
+Новая вкладка⇒Nueva pestaña
+Закрыть вкладку⇒Cerrar pestaña
+Вернуть вкладку⇒Reabrir pestaña
+Стол слева⇒Escritorio izquierdo
+Стол справа⇒Escritorio derecho
+Мультимедиа⇒Multimedia
+Громче⇒Subir volumen
+Тише⇒Bajar volumen
+Без звука⇒Silencio
+Пауза⇒Pausa
+Играть или пауза⇒Reproducir o pausa
+След. трек⇒Siguiente pista
+Пред. трек⇒Pista anterior
+Стоп⇒Detener
+Плеер⇒Reproductor
+Калькулятор⇒Calculadora
+Компьютер⇒Computador
+Почта⇒Correo
+Браузер⇒Navegador
+Поиск⇒Buscar
+Назад⇒Atrás
+Вперёд⇒Adelante
+Обновить⇒Actualizar
+Избранное⇒Favoritos
+Левая⇒Izquierda
+Правая⇒Derecha
+Средняя⇒Central
+Мышь назад⇒Ratón atrás
+Мышь вперёд⇒Ratón adelante
+Колесо вверх⇒Rueda arriba
+Колесо вниз⇒Rueda abajo
+Система⇒Sistema
+Отключить⇒Desactivar
+Клавиша ничего не делает⇒La tecla no hace nada
+Сон⇒Suspender
+Усыпить компьютер⇒Poner la computadora en modo suspensión
+Макрос⇒Macro
+Другое⇒Otro
+мышь⇒ratón
+Символ «⇒Carácter “
+» нельзя набрать в ⇒” no se puede escribir en el
+русской⇒ruso
+английской⇒inglés
+ раскладке.⇒ diseño.
+ пустой. Запиши его или убери.⇒ está vacío. Grábalo o elimínalo.
+Макрос слишком длинный. Сделай его короче.⇒El macro es demasiado largo. Hazlo más corto.
+Это не профиль K2 или файл повреждён.⇒Esto no es un perfil K2 o el archivo está dañado.
+Свой рисунок⇒Dibujo personalizado
+Выключить⇒Apagar
+Ровный свет⇒Luz estática
+Дыхание⇒Respiración
+Смена цветов⇒Ciclo de colores
+Волна⇒Onda
+Перелив⇒Brillo
+Круги⇒Ondas
+По краям⇒Bordes
+Змейка⇒Serpiente
+Бегущая линия⇒Línea en movimiento
+Косые линии⇒Líneas diagonales
+Туда-сюда⇒Alante y retroceso
+Звёзды⇒Estrellas
+Дождь⇒Lluvia
+Конфетти⇒Confeti
+Вспышка⇒Destello
+Затухание⇒Desvanecimiento
+Линии от нажатия⇒Líneas al pulsar
+Косые от нажатия⇒Diagonales al pulsar
+Круги от нажатия⇒Ondas al pulsar
+Грузия⇒Georgia
+Беларусь⇒Bielorrusia
+Украина⇒Ucrania
+Казахстан⇒Kazajistán
+Армения⇒Armenia
+Азербайджан⇒Azerbaiyán
+Узбекистан⇒Uzbekistán
+Киргизия⇒Kirguistán
+Молдова⇒Moldavia
+Литва⇒Lituania
+Латвия⇒Letonia
+Эстония⇒Estonia
+Германия⇒Alemania
+Франция⇒Francia
+Италия⇒Italia
+Испания⇒España
+Португалия⇒Portugal
+Великобритания⇒Reino Unido
+Ирландия⇒Irlanda
+Нидерланды⇒Países Bajos
+Бельгия⇒Bélgica
+Швейцария⇒Suiza
+Австрия⇒Austria
+Польша⇒Polonia
+Чехия⇒Chequia
+Россия⇒Rusia
+Венгрия⇒Hungría
+Румыния⇒Rumanía
+Болгария⇒Bulgaria
+Сербия⇒Serbia
+Греция⇒Grecia
+Швеция⇒Suecia
+Норвегия⇒Noruega
+Финляндия⇒Finlandia
+Дания⇒Dinamarca
+США⇒EEUU
+Канада⇒Canadá
+Мексика⇒México
+Бразилия⇒Brasil
+Аргентина⇒Argentina
+Турция⇒Turquía
+Израиль⇒Israel
+Индия⇒India
+Китай⇒China
+Япония⇒Japón
+Корея⇒Corea
+Вьетнам⇒Vietnam
+Клавиатура⇒Teclado
+Выбор цвета мышью. Рядом есть поле для кода цвета⇒Selecciona un color con el ratón. Hay un campo para el código de color al lado
+Windows не дала следить за клавишами.⇒Windows no permitió observar las teclas.
+Ищу клавиатуру…⇒Buscando teclado…
+Эффекты⇒Efectos
+Рисование⇒Dibujo
+Флаги стран⇒Banderas de países
+Кисть⇒Pincel
+Ластик⇒Goma de borrar
+Взять цвет с клавиши⇒Tomar color de una tecla
+Покрасить группу выбранным цветом⇒Pintar un grupo con el color elegido
+Готовые переливы⇒Gradientes listos
+Цвет⇒Color
+Код цвета⇒Código de color
+Код цвета, например #FF7A3D⇒Código de color, por ejemplo #FF7A3D
+Яркость⇒Brillo
+Вернуть яркость⇒Restaurar brillo
+Скорость⇒Velocidad
+Направление⇒Dirección
+Радужные цвета⇒Colores arcoíris
+Поменять Del и Insert⇒Intercambiar Del e Insert
+Del станет Insert, а Fn + Del будет удалять⇒Del se convierte en Insert, y Fn + Del borrará
+Поменять местами с…⇒Cambiar con…
+Нажми и щёлкни по второй клавише⇒Presiona y haz clic en la segunda tecla
+Как обычно⇒Como de costumbre
+Вместе с:⇒Junto con:
+Мои макросы⇒Mis macros
+Передвинуть шаг раньше⇒Mover paso antes
+Передвинуть шаг позже⇒Mover paso después
+Убрать шаг⇒Eliminar paso
+Удалить макрос⇒Eliminar macro
+Шаги макроса⇒Pasos del macro
+Как повторять⇒Cómo repetir
+Один раз⇒Una vez
+До нажатия⇒Hasta pulsado
+Раз:⇒Veces:
+Сколько раз⇒Cuántas veces
+Добавить текст⇒Agregar texto
+Текст для макроса⇒Texto para el macro
+Сработает в той раскладке, на которой написан⇒Funciona en la distribución en que está escrito
+Пауза, мс⇒Pausa, ms
+Пауза в миллисекундах⇒Pausa en milisegundos
+Добавить⇒Agregar
+Всем⇒Todos
+Поставить эту паузу во всех местах⇒Usar esta pausa en todos los lugares
+Добавить мышь⇒Agregar ratón
+Начать заново⇒Empezar de nuevo
+Клавиши Fn и Light компьютер не видит, поэтому здесь они не отмечаются. Верхний ряд отмечается, когда он работает как F1–F12.⇒Las teclas Fn y Light no se ven en el ordenador, por lo que aquí no se marcan. La fila superior se marca cuando funciona como F1–F12.
+Сохранить то, что сейчас на экране⇒Guardar lo que está en pantalla ahora
+Название⇒Nombre
+Название профиля⇒Nombre del perfil
+Сохранить профиль⇒Guardar perfil
+Добавить из файла⇒Agregar desde archivo
+Открыть папку⇒Abrir carpeta
+Профилей пока нет. Настрой подсветку и клавиши, придумай название и сохрани: потом переключишь одной кнопкой.⇒No hay perfiles todavía. Configura la iluminación y las teclas, inventa un nombre y guarda: luego cambia con un solo botón.
+Автозагрузка⇒Inicio automático
+Макросы, назначения клавиш и отключение Win выполняет сама программа, поэтому она должна быть запущена. Если закрыть окно, она останется у часов. Выйти совсем: правой кнопкой по значку у часов.⇒Los macros, asignaciones de teclas y el bloqueo de Win los ejecuta la propia aplicación, por lo que debe estar en ejecución. Si cierras la ventana, seguirá en el área de notificaciones. Salir completamente: clic derecho en el icono del área de notificaciones.
+Запускать вместе с Windows⇒Iniciar con Windows
+Игровой режим⇒Modo juego
+Отключить клавишу Win, чтобы не вылетать из игры⇒Desactivar la tecla Win para no salir de los juegos
+Повтор при удержании клавиши⇒Repetición al mantener pulsada
+Это настройка Windows: действует сразу и на все клавиатуры.⇒Esta es una configuración de Windows: se aplica inmediatamente a todos los teclados.
+Задержка перед повтором⇒Retraso antes de repetir
+Скорость повтора⇒Velocidad de repetición
+Поле для проверки⇒Campo de prueba
+Зажми здесь любую клавишу, чтобы проверить⇒Mantén pulsada cualquier tecla aquí para probar
+Сброс⇒Restablecer
+Все клавиши как обычно⇒Todas las teclas como de costumbre
+Удалить все макросы⇒Eliminar todos los macros
+Вернуть как было до программы⇒Restaurar como antes de la aplicación
+Все три кнопки срабатывают сразу.⇒Los tres botones actúan inmediatamente.
+Сочетания на самой клавиатуре⇒Atajos en el teclado mismo
+Из инструкции к K2 и с сайта Keychron. Работают и без программы.⇒Del manual del K2 y del sitio de Keychron. Funcionan sin la aplicación.
+Fn + I + D, держать от 3 до 6 секунд    поменять Del и Insert местами. Если включишь и это, и такой же переключатель в «Клавишах», они отменят друг друга.⇒Fn + I + D, mantén de 3 a 6 segundos para intercambiar Del e Insert. Si activas esto y el mismo interruptor en “Teclas”, se cancelarán mutuamente.
+Fn + X + L, держать 4 секунды    верхний ряд: F1–F12 или мультимедиа⇒Fn + X + L, mantén 4 segundos la fila superior: F1–F12 o multimedia
+Fn + J + Z, держать 4 секунды    полный сброс клавиатуры до заводских настроек⇒Fn + J + Z, mantén 4 segundos para restablecer el teclado a los valores de fábrica
