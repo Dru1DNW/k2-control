@@ -13,7 +13,7 @@ Unofficial project, not affiliated with Keychron.
 - **Profiles**: lighting, keys and macros together under one name, switch with one click.
 - **Key test**: press every key and see which ones work.
 - **Settings**: start with Windows, disable the Win key for games, Windows key repeat delay and speed, reset.
-- Everything saves automatically. Languages: Russian, English (more in `lang/`); on first start the app follows the Windows language.
+- Everything saves automatically. Languages: English, Chinese, French, Georgian, German, Portuguese, Russian, Spanish, Turkish, Ukrainian; on first start the app follows the Windows language.
 
 Key remaps and macros are done by the app itself, so it keeps running in the tray when you close the window.
 
@@ -29,7 +29,7 @@ Put the `lang` folder next to `K2.exe`.
 
 ## Translations
 
-`lang/xx.txt` holds lines `Russian text⇒translation`. Copy `lang/en.txt`, translate the right side, name the file with the two-letter language code.
+`lang/xx.txt` holds lines `Russian text⇒translation`. Copy `lang/en.txt`, translate the right side, name the file with the two-letter language code. Most translations were made with a local AI model, so corrections from native speakers are very welcome.
 
 ## Feedback
 
