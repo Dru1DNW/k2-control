@@ -1,0 +1,7 @@
+# build output and personal settings of whoever runs the app
+K2.exe
+settings.k2
+settings.k2.tmp
+language.txt
+backup/
+profiles/

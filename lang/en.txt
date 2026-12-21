@@ -1,0 +1,321 @@
+Программа осталась у часов. Выйти совсем: правой кнопкой по значку.⇒The app stays in the tray. To quit, right-click its icon.
+Открыть⇒Open
+Выход⇒Quit
+Изменения не сохранены. Закрыть без них?⇒Changes are not saved. Close without them?
+Подсветка⇒Lighting
+Выбери эффект, раскрась клавиши сам или поставь флаг.⇒Pick an effect, paint the keys yourself or choose a flag.
+Клавиши⇒Keys
+Щёлкни по клавише и выбери, что она будет делать. Действует, пока программа запущена.⇒Click a key and choose what it does. Works while the app is running.
+Макросы⇒Macros
+Щёлкни по клавише, на которую повесить макрос, и запиши нажатия. Действует, пока программа запущена.⇒Click the key for the macro and record your presses. Works while the app is running.
+Профили⇒Profiles
+Подсветка, клавиши и макросы вместе, под своим названием.⇒Lighting, keys and macros together, under one name.
+Проверка клавиш⇒Key test
+Нажимай все клавиши подряд: рабочие закрасятся.⇒Press every key: working ones get colored.
+Настройки⇒Settings
+Игровой режим, сброс и полезные сочетания.⇒Game mode, reset and useful shortcuts.
+K2 подключена по кабелю⇒K2 connected by cable
+K2 не видна. Подключи кабель, переключатель сбоку на Cable⇒K2 not found. Plug in the cable, side switch to Cable
+Читаю подсветку клавиатуры…⇒Reading keyboard lighting…
+Подключи клавиатуру кабелем.⇒Connect the keyboard by cable.
+Подсветка вернулась как в программе.⇒Lighting restored to what the app shows.
+ Подсветка запишется, когда подключишь кабель.⇒ Lighting will be written when you plug in the cable.
+Подсветка запишется, когда подключишь кабель.⇒Lighting will be written when you plug in the cable.
+Записываю в клавиатуру…⇒Writing to keyboard…
+● Записать нажатия⇒● Record presses
+Ничего не записано.⇒Nothing recorded.
+Запись готова.⇒Recording done.
+Обмен отменён.⇒Swap cancelled.
+С клавишей ⇒Key
+ поменять нельзя: ею управляет сама клавиатура.⇒ can't be swapped: the keyboard itself controls it.
+Клавиши ⇒Keys
+ и ⇒ and
+ поменялись местами.⇒ swapped places.
+Цвет #⇒Color #
+Все⇒All
+Стрелки⇒Arrows
+Цифры⇒Digits
+Буквы⇒Letters
+Остальные⇒Others
+Радуга⇒Rainbow
+Закат⇒Sunset
+Океан⇒Ocean
+Лес⇒Forest
+Неон⇒Neon
+Лава⇒Lava
+Лёд⇒Ice
+: флаг сейчас загорится на K2.⇒: the flag will light up on K2 now.
+Флаг: ⇒Flag:
+Направление: ⇒Direction:
+Теперь щёлкни на картинке по второй клавише. Чтобы отменить, щёлкни снова по ⇒Now click the second key in the picture. To cancel, click again on
+Del станет Insert, а Fn + Del будет удалять.⇒Del becomes Insert, and Fn + Del will delete.
+Del и Insert снова на своих местах.⇒Del and Insert are back in place.
+Выбери клавишу на картинке⇒Pick a key in the picture
+Клавишу ⇒Key
+ менять нельзя: ею управляет сама клавиатура⇒ can't be changed: the keyboard itself controls it
+как обычно⇒as usual
+Сначала выбери шаг в списке.⇒First pick a step in the list.
+Макрос убран.⇒Macro removed.
+Мышь⇒Mouse
+Нужно число от ⇒Need a number from
+ до ⇒ to
+Сначала выбери клавишу на картинке.⇒First pick a key in the picture.
+Выбери один шаг, который нужно передвинуть.⇒Pick one step to move.
+■ Остановить⇒■ Stop
+Идёт запись. Нажимай клавиши, потом щёлкни мышью «Остановить».⇒Recording. Press keys, then click “Stop” with the mouse.
+Макрос на клавише ⇒Macro on key
+На клавише ⇒Key
+ макроса пока нет⇒ has no macro yet
+Напиши название без знаков \ / : * ? " < > |⇒Write a name without \ / : * ? " < > |
+Профиль «⇒Profile “
+» уже есть. Заменить его?⇒” already exists. Replace it?
+» сохранён.⇒” saved.
+Профиль K2|*.k2⇒K2 profile|*.k2
+Такой профиль уже есть. Заменить его?⇒This profile already exists. Replace it?
+Профиль добавлен.⇒Profile added.
+ мс⇒ ms
+ из ⇒ of
+Готово.⇒Done.
+Убрать все назначения клавиш и макросы?⇒Remove all key assignments and macros?
+Удалить все макросы?⇒Delete all macros?
+Вернуть подсветку, которая была до первого запуска, и убрать все назначения клавиш и макросы?⇒Restore the lighting from before the first run and remove all key assignments and macros?
+Файл backup\led.bin повреждён.⇒File backup\led.bin is damaged.
+Всё вернулось как было.⇒Everything is back as it was.
+» не читается: файл повреждён.⇒” can't be read: the file is damaged.
+Включить⇒Turn on
+» включён.⇒” is on.
+Удалить⇒Delete
+Удалить профиль «⇒Delete profile “
+»? Вернуть его будет нельзя.⇒”? This can't be undone.
+Последняя: ⇒Last:
+Все клавиши работают⇒All keys work
+Проверено ⇒Checked
+Можно зажать несколько сразу и посмотреть, сколько увидит компьютер.⇒Hold several at once to see how many the computer sees.
+Больше всего одновременно: ⇒Most at once:
+Клавиатура не найдена. Подключи K2 кабелем и поставь боковой переключатель в положение Cable.⇒Keyboard not found. Connect K2 by cable and set the side switch to Cable.
+Клавиатура не приняла данные. Проверь кабель.⇒The keyboard did not accept the data. Check the cable.
+Клавиатура не ответила. Проверь кабель.⇒The keyboard did not answer. Check the cable.
+Клавиатура отклонила команду 0x⇒The keyboard rejected command 0x
+. Попробуй ещё раз.⇒. Try again.
+Клавиатура сохранила не то, что было отправлено. Запиши ещё раз.⇒The keyboard saved something other than what was sent. Write again.
+Ctrl справа⇒Right Ctrl
+Shift справа⇒Right Shift
+Alt справа⇒Right Alt
+Win справа⇒Right Win
+Пробел⇒Space
+Меню⇒Menu
+код ⇒code
+Нет на K2⇒Not on K2
+Буквы и цифры⇒Letters and digits
+Служебные⇒Service keys
+Сочетания⇒Shortcuts
+Копировать⇒Copy
+Вставить⇒Paste
+Вырезать⇒Cut
+Отменить⇒Undo
+Повторить⇒Redo
+Выделить всё⇒Select all
+Сохранить⇒Save
+Найти⇒Find
+Снимок области⇒Screen snip
+Буфер обмена⇒Clipboard
+Эмодзи⇒Emoji
+Сменить язык⇒Switch language
+Win + Пробел⇒Win + Space
+Другое окно⇒Next window
+Закрыть окно⇒Close window
+Рабочий стол⇒Desktop
+Проводник⇒Explorer
+Блокировка⇒Lock
+Диспетчер задач⇒Task Manager
+Новая вкладка⇒New tab
+Закрыть вкладку⇒Close tab
+Вернуть вкладку⇒Reopen tab
+Стол слева⇒Desktop left
+Стол справа⇒Desktop right
+Мультимедиа⇒Media
+Громче⇒Volume up
+Тише⇒Volume down
+Без звука⇒Mute
+Пауза⇒Pause
+Играть или пауза⇒Play or pause
+След. трек⇒Next track
+Пред. трек⇒Prev. track
+Стоп⇒Stop
+Плеер⇒Player
+Калькулятор⇒Calculator
+Компьютер⇒Computer
+Почта⇒Mail
+Браузер⇒Browser
+Поиск⇒Search
+Назад⇒Back
+Вперёд⇒Forward
+Обновить⇒Refresh
+Избранное⇒Favorites
+Левая⇒Left
+Правая⇒Right
+Средняя⇒Middle
+Мышь назад⇒Mouse back
+Мышь вперёд⇒Mouse forward
+Колесо вверх⇒Wheel up
+Колесо вниз⇒Wheel down
+Система⇒System
+Отключить⇒Disable
+Клавиша ничего не делает⇒The key does nothing
+Сон⇒Sleep
+Усыпить компьютер⇒Put the computer to sleep
+Макрос⇒Macro
+Другое⇒Other
+мышь⇒mouse
+Символ «⇒Character “
+» нельзя набрать в ⇒” can't be typed in the
+русской⇒Russian
+английской⇒English
+ раскладке.⇒ layout.
+ пустой. Запиши его или убери.⇒ is empty. Record it or remove it.
+Макрос слишком длинный. Сделай его короче.⇒The macro is too long. Make it shorter.
+Это не профиль K2 или файл повреждён.⇒This is not a K2 profile or the file is damaged.
+Свой рисунок⇒Custom drawing
+Выключить⇒Off
+Ровный свет⇒Static
+Дыхание⇒Breathing
+Смена цветов⇒Color cycle
+Волна⇒Wave
+Перелив⇒Shimmer
+Круги⇒Ripples
+По краям⇒Edges
+Змейка⇒Snake
+Бегущая линия⇒Running line
+Косые линии⇒Diagonal lines
+Туда-сюда⇒Back and forth
+Звёзды⇒Stars
+Дождь⇒Rain
+Конфетти⇒Confetti
+Вспышка⇒Flash
+Затухание⇒Fade
+Линии от нажатия⇒Lines on press
+Косые от нажатия⇒Diagonals on press
+Круги от нажатия⇒Ripples on press
+Грузия⇒Georgia
+Беларусь⇒Belarus
+Украина⇒Ukraine
+Казахстан⇒Kazakhstan
+Армения⇒Armenia
+Азербайджан⇒Azerbaijan
+Узбекистан⇒Uzbekistan
+Киргизия⇒Kyrgyzstan
+Молдова⇒Moldova
+Литва⇒Lithuania
+Латвия⇒Latvia
+Эстония⇒Estonia
+Германия⇒Germany
+Франция⇒France
+Италия⇒Italy
+Испания⇒Spain
+Португалия⇒Portugal
+Великобритания⇒United Kingdom
+Ирландия⇒Ireland
+Нидерланды⇒Netherlands
+Бельгия⇒Belgium
+Швейцария⇒Switzerland
+Австрия⇒Austria
+Польша⇒Poland
+Чехия⇒Czechia
+Россия⇒Russia
+Венгрия⇒Hungary
+Румыния⇒Romania
+Болгария⇒Bulgaria
+Сербия⇒Serbia
+Греция⇒Greece
+Швеция⇒Sweden
+Норвегия⇒Norway
+Финляндия⇒Finland
+Дания⇒Denmark
+США⇒USA
+Канада⇒Canada
+Мексика⇒Mexico
+Бразилия⇒Brazil
+Аргентина⇒Argentina
+Турция⇒Turkey
+Израиль⇒Israel
+Индия⇒India
+Китай⇒China
+Япония⇒Japan
+Корея⇒Korea
+Вьетнам⇒Vietnam
+Клавиатура⇒Keyboard
+Выбор цвета мышью. Рядом есть поле для кода цвета⇒Pick a color with the mouse. There is a color code field next to it
+Windows не дала следить за клавишами.⇒Windows did not allow watching the keys.
+Ищу клавиатуру…⇒Looking for the keyboard…
+Эффекты⇒Effects
+Рисование⇒Drawing
+Флаги стран⇒Country flags
+Кисть⇒Brush
+Ластик⇒Eraser
+Взять цвет с клавиши⇒Pick color from a key
+Покрасить группу выбранным цветом⇒Paint a group with the chosen color
+Готовые переливы⇒Ready gradients
+Цвет⇒Color
+Код цвета⇒Color code
+Код цвета, например #FF7A3D⇒Color code, e.g. #FF7A3D
+Яркость⇒Brightness
+Вернуть яркость⇒Restore brightness
+Скорость⇒Speed
+Направление⇒Direction
+Радужные цвета⇒Rainbow colors
+Поменять Del и Insert⇒Swap Del and Insert
+Del станет Insert, а Fn + Del будет удалять⇒Del becomes Insert, and Fn + Del will delete
+Поменять местами с…⇒Swap with…
+Нажми и щёлкни по второй клавише⇒Press, then click the second key
+Как обычно⇒As usual
+Вместе с:⇒Together with:
+Мои макросы⇒My macros
+Передвинуть шаг раньше⇒Move step earlier
+Передвинуть шаг позже⇒Move step later
+Убрать шаг⇒Remove step
+Удалить макрос⇒Delete macro
+Шаги макроса⇒Macro steps
+Как повторять⇒How to repeat
+Один раз⇒Once
+До нажатия⇒Until pressed
+Раз:⇒Times:
+Сколько раз⇒How many times
+Добавить текст⇒Add text
+Текст для макроса⇒Macro text
+Сработает в той раскладке, на которой написан⇒Works in the layout it is written in
+Пауза, мс⇒Pause, ms
+Пауза в миллисекундах⇒Pause in milliseconds
+Добавить⇒Add
+Всем⇒All
+Поставить эту паузу во всех местах⇒Use this pause everywhere
+Добавить мышь⇒Add mouse
+Начать заново⇒Start over
+Клавиши Fn и Light компьютер не видит, поэтому здесь они не отмечаются. Верхний ряд отмечается, когда он работает как F1–F12.⇒The computer can't see the Fn and Light keys, so they are not marked here. The top row is marked when it works as F1–F12.
+Сохранить то, что сейчас на экране⇒Save what is on screen now
+Название⇒Name
+Название профиля⇒Profile name
+Сохранить профиль⇒Save profile
+Добавить из файла⇒Add from file
+Открыть папку⇒Open folder
+Профилей пока нет. Настрой подсветку и клавиши, придумай название и сохрани: потом переключишь одной кнопкой.⇒No profiles yet. Set up lighting and keys, give it a name and save: then switch with one button.
+Автозагрузка⇒Startup
+Макросы, назначения клавиш и отключение Win выполняет сама программа, поэтому она должна быть запущена. Если закрыть окно, она останется у часов. Выйти совсем: правой кнопкой по значку у часов.⇒Macros, key assignments and the Win lock are run by the app itself, so it must be running. Closing the window keeps it in the tray. To quit, right-click the tray icon.
+Запускать вместе с Windows⇒Start with Windows
+Игровой режим⇒Game mode
+Отключить клавишу Win, чтобы не вылетать из игры⇒Disable the Win key so you don't drop out of games
+Повтор при удержании клавиши⇒Key repeat when held
+Это настройка Windows: действует сразу и на все клавиатуры.⇒This is a Windows setting: it applies at once and to all keyboards.
+Задержка перед повтором⇒Delay before repeat
+Скорость повтора⇒Repeat speed
+Поле для проверки⇒Test field
+Зажми здесь любую клавишу, чтобы проверить⇒Hold any key here to test
+Сброс⇒Reset
+Все клавиши как обычно⇒All keys as usual
+Удалить все макросы⇒Delete all macros
+Вернуть как было до программы⇒Restore as before the app
+Все три кнопки срабатывают сразу.⇒All three buttons act immediately.
+Сочетания на самой клавиатуре⇒Shortcuts on the keyboard itself
+Из инструкции к K2 и с сайта Keychron. Работают и без программы.⇒From the K2 manual and the Keychron site. They work without the app.
+Fn + I + D, держать от 3 до 6 секунд    поменять Del и Insert местами. Если включишь и это, и такой же переключатель в «Клавишах», они отменят друг друга.⇒Fn + I + D, hold 3 to 6 seconds    swap Del and Insert. If you turn on both this and the same switch in “Keys”, they cancel each other.
+Fn + X + L, держать 4 секунды    верхний ряд: F1–F12 или мультимедиа⇒Fn + X + L, hold 4 seconds    top row: F1–F12 or media
+Fn + J + Z, держать 4 секунды    полный сброс клавиатуры до заводских настроек⇒Fn + J + Z, hold 4 seconds    full factory reset of the keyboard
