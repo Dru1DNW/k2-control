@@ -318,8 +318,22 @@ public class Ui
     void SetFx(Effect e, bool rainbow)
     {
         int dir = e.Directions == null ? 0 : (e.Directions[0] == '↑' ? 2 : 0) + (Get<RadioButton>("Dir1").IsChecked == true ? 1 : 0);
-        int bright = (int)Get<Slider>("Bright").Value;
-        Lighting.Set(now.Leds, e, paint, rainbow, bright, e.Speed ? (int)Get<Slider>("Speed").Value : 0, dir);
+        int bright = Whole(Get<Slider>("Bright").Value);
+        Lighting.Set(now.Leds, e, paint, rainbow, bright, e.Speed ? Whole(Get<Slider>("Speed").Value) : 0, dir);
+    }
+
+    static int Whole(double value) { return (int)Math.Round(value, MidpointRounding.AwayFromZero); }
+
+    // Кружок плавно идёт за мышью, откуда бы ни потянули; changed зовём, только когда сменилось целое значение.
+    static void Smooth(Slider s, Action changed)
+    {
+        const double thumb = 16; // ширина кружка в ui.xaml
+        Action<MouseEventArgs> follow = e => s.Value = (e.GetPosition(s).X - thumb / 2) / Math.Max(1, s.ActualWidth - thumb) * s.Maximum;
+        s.PreviewMouseLeftButtonDown += (o, e) => { s.Focus(); if (s.CaptureMouse()) follow(e); e.Handled = true; };
+        s.PreviewMouseMove += (o, e) => { if (s.IsMouseCaptured) follow(e); };
+        s.PreviewMouseLeftButtonUp += (o, e) => { if (s.IsMouseCaptured) s.ReleaseMouseCapture(); };
+        s.LostMouseCapture += delegate { s.Value = Whole(s.Value); };
+        s.ValueChanged += (o, e) => { if (Whole(e.OldValue) != Whole(e.NewValue)) changed(); };
     }
 
     void LightEdited() { if (loading) return; SetFx(Fx, Get<CheckBox>("Rainbow").IsChecked == true); LightChanged(); }
@@ -333,7 +347,7 @@ public class Ui
             Get<WrapPanel>("Effects").Children.Add(chip);
         }
         foreach (var tab in new[] { "Fx", "Draw", "Flags" }) Get<RadioButton>("Tab" + tab).Checked += delegate { RefreshLight(); };
-        foreach (var s in new[] { "Bright", "Speed" }) Get<Slider>(s).ValueChanged += delegate { LightEdited(); };
+        foreach (var s in new[] { "Bright", "Speed" }) { Smooth(Get<Slider>(s), LightEdited); Get<Slider>(s).LostMouseCapture += delegate { RefreshLight(); }; }
         foreach (var d in new[] { "Dir0", "Dir1" }) Get<RadioButton>(d).Checked += delegate { LightEdited(); };
         Toggled(Get<CheckBox>("Rainbow"), LightEdited);
 
@@ -406,9 +420,10 @@ public class Ui
         if (now.Leds[at] != 0 && e.Mono && !Lighting.Rainbow(now.Leds)) paint = Lighting.Main(now.Leds);
         picker.Set(paint); Get<Border>("ColorNow").Background = new SolidColorBrush(paint);
         var hex = Get<TextBox>("Hex"); if (!hex.IsKeyboardFocused) hex.Text = "#" + paint.ToString().Substring(3);
-        if (e != Lighting.Off) Get<Slider>("Bright").Value = now.Leds[at + 9];
-        if (e.Speed) Get<Slider>("Speed").Value = now.Leds[at + 10];
-        Get<TextBlock>("BrightText").Text = Get<Slider>("Bright").Value.ToString(); Get<TextBlock>("SpeedText").Text = Get<Slider>("Speed").Value.ToString();
+        var bright = Get<Slider>("Bright"); var speed = Get<Slider>("Speed"); // пока тянут мышью, кружок не поправляем
+        if (e != Lighting.Off && !bright.IsMouseCaptured) bright.Value = now.Leds[at + 9];
+        if (e.Speed && !speed.IsMouseCaptured) speed.Value = now.Leds[at + 10];
+        Get<TextBlock>("BrightText").Text = now.Leds[at + 9].ToString(); Get<TextBlock>("SpeedText").Text = now.Leds[at + 10].ToString();
         if (e.Directions != null)
             for (int i = 0; i < 2; i++) { var d = Get<RadioButton>("Dir" + i); d.Content = e.Directions[i].ToString(); d.IsChecked = (now.Leds[at + 11] & 1) == i; AutomationProperties.SetName(d, new[] { "Направление: ", "Направление: " }[i] + e.Directions[i]); }
         Get<CheckBox>("Rainbow").IsChecked = Lighting.Rainbow(now.Leds);
@@ -608,10 +623,10 @@ public class Ui
         // Повтор клавиш: SPI_SETKEYBOARDDELAY (0..3 = 250..1000 мс) и SPI_SETKEYBOARDSPEED (0..31 ≈ 2,5..30 в секунду), с записью в профиль Windows.
         var delay = Get<Slider>("RepeatDelay"); var speed = Get<Slider>("RepeatSpeed");
         delay.Value = SystemParameters.KeyboardDelay; speed.Value = SystemParameters.KeyboardSpeed;
-        Action repeatText = () => { Get<TextBlock>("RepeatDelayText").Text = L.T((250 + 250 * (int)delay.Value) + " мс"); Get<TextBlock>("RepeatSpeedText").Text = L.T((int)speed.Value + " из 31"); };
+        Action repeatText = () => { Get<TextBlock>("RepeatDelayText").Text = L.T((250 + 250 * Whole(delay.Value)) + " мс"); Get<TextBlock>("RepeatSpeedText").Text = L.T(Whole(speed.Value) + " из 31"); };
         repeatText();
-        delay.ValueChanged += delegate { SystemParametersInfo(0x17, (uint)delay.Value, IntPtr.Zero, 3); repeatText(); };
-        speed.ValueChanged += delegate { SystemParametersInfo(0x0B, (uint)speed.Value, IntPtr.Zero, 3); repeatText(); };
+        Smooth(delay, () => { SystemParametersInfo(0x17, (uint)Whole(delay.Value), IntPtr.Zero, 3); repeatText(); });
+        Smooth(speed, () => { SystemParametersInfo(0x0B, (uint)Whole(speed.Value), IntPtr.Zero, 3); repeatText(); });
         Toggled(Get<CheckBox>("AutoStart"), delegate { if (Try(delegate { AutoStart = Get<CheckBox>("AutoStart").IsChecked == true; })) Say("Готово."); });
         Btn("ResetKeys").Click += delegate { if (Ask("Убрать все назначения клавиш и макросы?")) { now.Map = new KeyMap(); Changed(); Say("Готово."); } };
         Btn("ResetMacros").Click += delegate { if (Ask("Удалить все макросы?")) { foreach (int i in now.Map.Macros.Keys.ToList()) now.Map.Set(i, 0, 0, 0, 0); Changed(); Say("Готово."); } };

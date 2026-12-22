@@ -107,8 +107,8 @@
       <Setter Property="Template"><Setter.Value><ControlTemplate TargetType="RepeatButton"><Border Background="Transparent"/></ControlTemplate></Setter.Value></Setter>
     </Style>
     <Style TargetType="Slider">
-      <Setter Property="Minimum" Value="0"/><Setter Property="Maximum" Value="15"/><Setter Property="IsSnapToTickEnabled" Value="True"/><Setter Property="TickFrequency" Value="1"/><Setter Property="SmallChange" Value="1"/><Setter Property="LargeChange" Value="3"/>
-      <Setter Property="IsMoveToPointEnabled" Value="True"/><Setter Property="Margin" Value="0,2,0,12"/><Setter Property="FocusVisualStyle" Value="{StaticResource Focus}"/>
+      <Setter Property="Minimum" Value="0"/><Setter Property="Maximum" Value="15"/><Setter Property="SmallChange" Value="1"/><Setter Property="LargeChange" Value="3"/>
+      <Setter Property="Margin" Value="0,2,0,12"/><Setter Property="FocusVisualStyle" Value="{StaticResource Focus}"/>
       <Setter Property="Template"><Setter.Value>
         <ControlTemplate TargetType="Slider">
           <Grid Height="22" Background="Transparent">
